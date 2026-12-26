@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "shorts-seo-studio",
+  "displayName": "Shorts SEO Studio",
+  "version": "1.0.0",
+  "description": "Packaging QA for YouTube Shorts, Reels and TikTok: Korean and English titles, a two-second hook check, description, hashtags, tags, affiliate and AI disclosures, a packaging score, and a READY or NEEDS FIX verdict.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "이 쇼츠 대본으로 제목 10안, 설명, 해시태그, 고정댓글을 만들고 Shorts SEO Studio로 점검해줘.",
+    "Audit this Shorts title, description and hashtags, then tell me what to fix before I upload.",
+    "scripts/ 폴더의 대본 전부를 업로드용 메타 JSON으로 일괄 변환해줘."
+  ],
+  "author": {
+    "name": "Human API Lab",
+    "url": "https://github.com/lsszz210"
+  },
+  "homepage": "https://github.com/lsszz210/shorts-seo-studio#readme",
+  "repository": "https://github.com/lsszz210/shorts-seo-studio",
+  "license": "MIT",
+  "keywords": [
+    "shorts",
+    "seo",
+    "youtube-shorts",
+    "tiktok",
+    "reels",
+    "metadata",
+    "affiliate-disclosure",
+    "korean",
+    "antigravity-plugin",
+    "gemini-cli-extension"
+  ]
+}

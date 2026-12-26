@@ -1,0 +1,6 @@
+{
+  "name": "shorts-seo-studio",
+  "version": "1.0.0",
+  "description": "Packaging QA for YouTube Shorts, Reels and TikTok: titles, two-second hook, description, hashtags, tags, affiliate and AI disclosures, a packaging score, and a READY or NEEDS FIX verdict.",
+  "contextFileName": "rules/GEMINI.md"
+}

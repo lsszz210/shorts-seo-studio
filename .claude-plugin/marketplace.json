@@ -1,0 +1,24 @@
+{
+  "name": "human-api-lab",
+  "owner": {
+    "name": "Human API Lab"
+  },
+  "description": "Official plugins from Human API Lab. Shorts SEO Studio checks short-form video packaging before upload.",
+  "plugins": [
+    {
+      "name": "shorts-seo-studio",
+      "source": "./plugin",
+      "displayName": "Shorts SEO Studio",
+      "description": "Packaging QA for YouTube Shorts, Reels and TikTok: titles, two-second hook, description, hashtags, tags, disclosures, a score, and a READY or NEEDS FIX verdict.",
+      "category": "marketing",
+      "tags": [
+        "shorts",
+        "seo",
+        "youtube-shorts",
+        "tiktok",
+        "metadata"
+      ],
+      "defaultEnabled": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "shorts-seo-studio",
+  "displayName": "Shorts SEO Studio",
+  "version": "1.0.0",
+  "description": "Packaging QA for YouTube Shorts, Reels and TikTok: Korean and English titles, a two-second hook check, description, hashtags, tags, affiliate and AI disclosures, a packaging score, and a READY or NEEDS FIX verdict.",
+  "author": {
+    "name": "Human API Lab"
+  },
+  "homepage": "https://github.com/lsszz210/shorts-seo-studio",
+  "repository": "https://github.com/lsszz210/shorts-seo-studio",
+  "license": "MIT",
+  "keywords": [
+    "shorts",
+    "seo",
+    "youtube-shorts",
+    "tiktok",
+    "reels",
+    "metadata",
+    "affiliate-disclosure",
+    "korean"
+  ],
+  "defaultEnabled": true,
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/lsszz210/shorts-seo-studio/blob/main/plugin/PRIVACY.md",
+  "documentationUrl": "https://github.com/lsszz210/shorts-seo-studio#readme",
+  "supportUrl": "https://github.com/lsszz210/shorts-seo-studio/issues",
+  "metadata": {
+    "publisher": "Human API Lab",
+    "author": "Sangseon Lee"
+  }
+}
