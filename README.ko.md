@@ -18,8 +18,8 @@ claude plugin marketplace add lsszz210/shorts-seo-studio
 claude plugin install shorts-seo-studio@human-api-lab
 ```
 
-설치 후 `/shorts-seo-studio:shorts-pack`, `/shorts-seo-studio:batch-seo`,
-`/shorts-seo-studio:meta-audit`를 실행합니다. 자세한 사용법은
+설치 후 `/shorts-seo-studio:shorts-pack`, `/shorts-seo-studio:shorts-batch`,
+`/shorts-seo-studio:shorts-audit`를 실행합니다. 자세한 사용법은
 [`plugin/README.ko.md`](plugin/README.ko.md)를 보세요.
 
 ## 저장소 구조
@@ -28,13 +28,12 @@ claude plugin install shorts-seo-studio@human-api-lab
 | --- | --- |
 | `.claude-plugin/marketplace.json` | 마켓플레이스 `human-api-lab`, 플러그인 소스 `./plugin` |
 | `plugin/` | Claude 디렉터리 플러그인 루트(제출 시 Plugin path `plugin`) |
-| `plugin/skills/` | 스킬 3개: `shorts-seo-studio`, `shorts-batch`, `shorts-meta-audit` |
-| `plugin/commands/` | `/shorts-pack`, `/batch-seo`, `/meta-audit` |
+| `plugin/skills/` | 스킬 3개(슬래시 명령으로 실행): `shorts-pack`, `shorts-batch`, `shorts-audit` |
 | `plugin/agents/` | 읽기 전용 `seo-reviewer` 서브에이전트 |
 | `plugin/.antigravity-plugin/plugin.json` | Antigravity 플러그인 매니페스트 |
 | `plugin/gemini-extension.json` + `plugin/rules/GEMINI.md` | Gemini CLI 확장 매니페스트·컨텍스트 |
 | `tools/shorts_seo_lint.py` | 메타데이터 JSON용 표준 라이브러리 린터 |
-| `tools/tests/` | 단위 테스트 120개(규칙·점수·CLI·문서 일관성) |
+| `tools/tests/` | 단위 테스트 121개(규칙·점수·CLI·문서 일관성) |
 | `MARKET_RESEARCH.md` | 시장조사·선정 근거(2026-12-26) |
 
 ## 선택 린터

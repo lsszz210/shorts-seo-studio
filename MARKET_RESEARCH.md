@@ -29,8 +29,8 @@
 - 플랫폼: **Claude Code 플러그인 우선**(디렉터리 제출용, 마크다운 전용·읽기 도구만) + **Antigravity/Gemini CLI 듀얼 매니페스트** (Release Guard 패턴).
 - 핵심 기능:
   1. `/shorts-seo-studio:shorts-pack` — 대본/주제 1건 → 제목 10안(한/영)·첫 2초 훅 진단·설명·해시태그 3~5·태그 5~8·고정댓글 CTA·썸네일 문구·컴플라이언스 점검·점수표.
-  2. `/shorts-seo-studio:batch-seo` — `scripts/*.md` 폴더 → 대본마다 `meta/<slug>.json`(업로드 파이프라인용) + 요약 표.
-  3. `/shorts-seo-studio:meta-audit` — 기존 메타 텍스트/JSON 점검 → 규칙 ID별 발견·점수·READY/NEEDS FIX 판정.
+  2. `/shorts-seo-studio:shorts-batch` — `scripts/*.md` 폴더 → 대본마다 `meta/<slug>.json`(업로드 파이프라인용) + 요약 표.
+  3. `/shorts-seo-studio:shorts-audit` — 기존 메타 텍스트/JSON 점검 → 규칙 ID별 발견·점수·READY/NEEDS FIX 판정.
   4. 에이전트 `seo-reviewer` — 읽기 전용 2차 검토.
 - 별도 동봉 도구(플러그인 폴더 밖 `tools/`): stdlib 전용 `shorts_seo_lint.py` CLI + 단위 테스트(같은 규칙 ID·임계값을 기계적으로 검증).
 - 한계: 조회수·수익 보장 없음. 실시간 검색량 조회 없음(로컬 규칙 기반). 플랫폼 한도는 2026-12 기준 공개 안내를 따르며 바뀔 수 있음.

@@ -20,8 +20,8 @@ claude plugin marketplace add lsszz210/shorts-seo-studio
 claude plugin install shorts-seo-studio@human-api-lab
 ```
 
-Then run `/shorts-seo-studio:shorts-pack`, `/shorts-seo-studio:batch-seo`, or
-`/shorts-seo-studio:meta-audit`. See [`plugin/README.md`](plugin/README.md) and
+Then run `/shorts-seo-studio:shorts-pack`, `/shorts-seo-studio:shorts-batch`, or
+`/shorts-seo-studio:shorts-audit`. See [`plugin/README.md`](plugin/README.md) and
 [`plugin/README.ko.md`](plugin/README.ko.md) for full usage.
 
 ## Repository layout
@@ -30,13 +30,12 @@ Then run `/shorts-seo-studio:shorts-pack`, `/shorts-seo-studio:batch-seo`, or
 | --- | --- |
 | `.claude-plugin/marketplace.json` | Marketplace `human-api-lab`, plugin source `./plugin` |
 | `plugin/` | The Claude directory plugin root (submit with plugin path `plugin`) |
-| `plugin/skills/` | Three skills: `shorts-seo-studio`, `shorts-batch`, `shorts-meta-audit` |
-| `plugin/commands/` | `/shorts-pack`, `/batch-seo`, `/meta-audit` |
+| `plugin/skills/` | Three skills, each runnable as a slash command: `shorts-pack`, `shorts-batch`, `shorts-audit` |
 | `plugin/agents/` | Read-only `seo-reviewer` subagent |
 | `plugin/.antigravity-plugin/plugin.json` | Antigravity plugin manifest |
 | `plugin/gemini-extension.json` + `plugin/rules/GEMINI.md` | Gemini CLI extension manifest and context |
 | `tools/shorts_seo_lint.py` | Optional stdlib linter for metadata JSON |
-| `tools/tests/` | 120 unit tests (rules, scoring, CLI, docs consistency) |
+| `tools/tests/` | 121 unit tests (rules, scoring, CLI, docs consistency) |
 | `MARKET_RESEARCH.md` | Market research and selection rationale (2026-12-26) |
 
 ## Optional linter
